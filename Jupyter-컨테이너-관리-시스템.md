@@ -112,19 +112,19 @@ Jupyter 컨테이너를 더 편리하게 관리할 수 있도록 도와주는 Ap
 ### endpoint
 
 1. dashboard/
-    - Method: HTTP GET
+    - HTTP GET
     - DB에 저장된 컨테이너 리스트들을 불러옴
 2. dashboard/{container_id}
-    - Method: HTTP GET
+    - HTTP GET
     - 특정 컨테이너의 상세정보를 불러옴
 3. dashboard/make
-    - Method: HTTP POST
+    - HTTP POST
     - Param: [컨테이너 이름, 컨테이너 포트, 요청한 클라이언트]
     - 생성한 도커컨테이너의 정보를 sqlite3에 저장
     - 컨테이너의 정보가 담기는 공유디렉터리 생성
     - 도커 컨테이너 생성하는 기능
 4. dashboard/remove
-    - Method: HTTP POST
+    - HTTP POST
     - Param: [컨테이너 이름]
     - jupyter_test1 이라는 컨테이너가 있을 경우
     jupyter_test1의 컨테이너와 공유디렉터리를 삭제
@@ -134,12 +134,12 @@ Jupyter 컨테이너를 더 편리하게 관리할 수 있도록 도와주는 Ap
     - jupyter_test1 이라는 컨테이너가 있을 경우
     jupyter_test1 컨테이너를 docker stop하거나 docker start의 명령을 내림
 6. dashboard/email
-    - Method: HTTP POST
+    - HTTP POST
     - Param: [컨테이너 이름]
     - jupyter_test1 이라는 컨테이너가 있을 경우
     jupyter_test1의 컨테이너의 접속정보를 클라이언트의 이메일로 보냄
 7. dashboard/log
-    - Method: HTTP GET
+    - HTTP GET
     - Param: [컨테이너 이름]
     - jupyter_test1 이라는 컨테이너가 있을 경우
     jupyter_test1의 로그를 5초 간격으로 요청함
