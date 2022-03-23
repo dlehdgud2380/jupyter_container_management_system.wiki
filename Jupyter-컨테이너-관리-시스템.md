@@ -47,7 +47,7 @@ Jupyter 컨테이너를 더 편리하게 관리할 수 있도록 도와주는 Ap
     - Plugin이 많고 많은 언어를 지원하고 가벼운 디버깅정도는 지원하는 가벼운 Editor
     - pycharm이라는 jetbrain사의 IDE가 있고 또는 파이썬의 IDLE이 있음
 5. Postfix
-    - 도커 로그의 이메일을 보내는 데 사용하였음
+    - 쥬피터 접속 정보 이메일을 보내는 데 사용하였음
 6. handmade jupyter 이미지
     - ubuntu 18.04 기반 컨테이너 + jupyter 설치
 
